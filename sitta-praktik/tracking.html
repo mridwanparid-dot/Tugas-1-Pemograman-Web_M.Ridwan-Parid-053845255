@@ -1,0 +1,58 @@
+<!-- tracking.html -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Tracking Pengiriman SITTA</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo">SITTA UT</div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="stok.html">Informasi Bahan Ajar</a>
+        <a href="tracking.html" class="active">Tracking Pengiriman</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="greeting-text">Tracking Pengiriman</div>
+          <div class="greeting-sub">Cari status pengiriman berdasarkan Nomor DO.</div>
+        </div>
+      </header>
+
+      <section class="card" style="margin-bottom:16px;">
+        <div class="form-group">
+          <label for="noDO">Nomor Delivery Order</label>
+          <input type="text" id="noDO" placeholder="Contoh: 2023001234">
+        </div>
+        <button class="btn btn-primary" id="btnCari">Cari DO</button>
+      </section>
+
+      <section id="hasilTracking" class="card" style="display:none;">
+        <h3 class="section-title">Detail Pengiriman</h3>
+        <p><strong>Nomor DO:</strong> <span id="noDOText"></span></p>
+        <p><strong>Nama:</strong> <span id="namaMhs"></span></p>
+        <p><strong>Status:</strong> <span id="statusKirim"></span></p>
+        <p><strong>Ekspedisi:</strong> <span id="ekspedisi"></span></p>
+        <p><strong>Tanggal Kirim:</strong> <span id="tglKirim"></span></p>
+        <p><strong>Paket Lokasi:</strong> <span id="paketLokasi"></span></p>
+        <p><strong>Total Pembayaran:</strong> <span id="totalBayar"></span></p>
+
+        <h4 class="section-title">Riwayat Perjalanan</h4>
+        <ul class="timeline" id="listPerjalanan"></ul>
+      </section>
+
+      <div id="notFound" class="card" style="margin-top:12px; display:none; color:#b91c1c;">
+        Nomor DO tidak ditemukan di dataTracking. Coba gunakan 2023001234 atau 2023005678.
+      </div>
+    </main>
+  </div>
+</body>
+</html>

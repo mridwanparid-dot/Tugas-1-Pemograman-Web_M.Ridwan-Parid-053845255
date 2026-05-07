@@ -1,0 +1,101 @@
+<!-- stok.html -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Stok Bahan Ajar SITTA</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo">SITTA UT</div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="stok.html" class="active">Informasi Bahan Ajar</a>
+        <a href="tracking.html">Tracking Pengiriman</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="greeting-text">Informasi Stok Bahan Ajar</div>
+          <div class="greeting-sub">
+            Daftar bahan ajar lengkap dengan cover, lokasi, dan jumlah stok.
+          </div>
+        </div>
+      </header>
+
+      <!-- GRID COVER BUKU -->
+      <section class="card">
+        <h3 class="section-title">Katalog Bahan Ajar</h3>
+        <div id="bookGrid" class="book-grid">
+          <!-- Kartu buku akan diisi lewat script.js -->
+        </div>
+      </section>
+
+      <!-- TABEL RINGKAS -->
+      <section class="card" style="margin-top:16px;">
+        <h3 class="section-title">Tabel Stok Ringkas</h3>
+        <table id="tabelStok">
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Kode Lokasi</th>
+              <th>Kode Barang</th>
+              <th>Nama Bahan Ajar</th>
+              <th>Jenis</th>
+              <th>Edisi</th>
+              <th>Stok</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Diisi oleh script.js -->
+          </tbody>
+        </table>
+      </section>
+
+      <!-- FORM TAMBAH STOK -->
+      <section class="card" style="margin-top:16px;">
+        <h3 class="section-title">Tambah Stok Baru</h3>
+        <form id="formStokBaru">
+          <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap:12px;">
+            <div class="form-group">
+              <label>Kode Lokasi</label>
+              <input type="text" id="kodeLokasiBaru" required placeholder="0JKT01">
+            </div>
+            <div class="form-group">
+              <label>Kode Barang</label>
+              <input type="text" id="kodeBarangBaru" required placeholder="EKMA9999">
+            </div>
+            <div class="form-group">
+              <label>Nama Bahan Ajar</label>
+              <input type="text" id="namaBaru" required>
+            </div>
+            <div class="form-group">
+              <label>Jenis Barang</label>
+              <input type="text" id="jenisBaru" required placeholder="BMP / Non BMP">
+            </div>
+            <div class="form-group">
+              <label>Edisi</label>
+              <input type="text" id="edisiBaru" required placeholder="1">
+            </div>
+            <div class="form-group">
+              <label>Stok</label>
+              <input type="number" id="stokBaru" required min="0">
+            </div>
+            <div class="form-group">
+              <label>URL Cover (opsional)</label>
+              <input type="text" id="coverBaru" placeholder="img/nama_file.jpg">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="margin-top:10px;">Tambah Stok</button>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

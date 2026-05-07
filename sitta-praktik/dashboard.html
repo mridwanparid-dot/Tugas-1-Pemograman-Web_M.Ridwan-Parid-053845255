@@ -1,0 +1,75 @@
+<!-- dashboard.html -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard SITTA UT</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        SITTA <span style="font-size:12px; font-weight:400;">UT</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="stok.html">Informasi Bahan Ajar</a>
+        <a href="tracking.html">Tracking Pengiriman</a>
+      </nav>
+      <div class="sidebar-footer">
+        Tugas Praktik 1 – Pemrograman Berbasis Web
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="greeting-text" id="greeting"></div>
+          <div class="greeting-sub">
+            Selamat datang di aplikasi pemesanan bahan ajar SITTA UT.
+          </div>
+        </div>
+        <div class="user-pill">
+          <span id="namaUser"></span>
+          <span class="badge" id="roleUser"></span>
+          <span style="margin-left:6px; font-size:11px;" id="lokasiUser"></span>
+          <button class="btn btn-text" id="btnLogout" style="margin-left:8px;">Keluar</button>
+        </div>
+      </header>
+
+      <section>
+        <h3 class="section-title">Ringkasan Stok</h3>
+        <div class="grid grid-3">
+          <div class="stat-card">
+            <div class="stat-label">Total Stok Semua Lokasi</div>
+            <div class="stat-value" id="statTotalStok">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Jumlah Judul Bahan Ajar</div>
+            <div class="stat-value" id="statJudul">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Judul dengan Stok &lt; 200</div>
+            <div class="stat-value" id="statStokRendah">0</div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h3 class="section-title">Menu Lain</h3>
+        <p style="font-size: 13px; color:#6b7280;">
+          Silakan gunakan menu di samping untuk mengelola stok dan melakukan tracking pengiriman.
+        </p>
+        <ul style="font-size: 13px;">
+          <li>Monitoring progress DO bahan ajar (simulasi di halaman Tracking).</li>
+          <li>Rekap stok bahan ajar (simulasi di halaman Stok).</li>
+          <li>Histori transaksi dapat ditambahkan sebagai pengembangan lanjutan.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
